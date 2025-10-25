@@ -1,0 +1,25 @@
+Personal Journal or Note Keeper
+
+Concept:
+Simple CRUD app for saving and managing text entries.
+
+Core features:
+
+Add a new note (title, content, date)
+
+List all notes
+
+Edit or delete notes
+
+Mark important notes
+
+Improvements from your current project:
+
+Introduces editing (update) functionality
+
+Deals with text data (content field)
+
+Can include search and sort features
+
+Optional:
+Add encryption (with cryptography) to make private journals secure.
